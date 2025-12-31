@@ -1,0 +1,63 @@
+# CLion IDE 相关
+.idea/
+cmake-build-*/
+.DS_Store
+
+# CMake 构建文件
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# 构建输出目录
+build/
+out/
+bin/
+lib/
+dist/
+
+# 编译生成的文件
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# 预编译头文件
+*.gch
+*.pch
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 用户特定文件
+*.swp
+*.swo
+*~
+.vscode/
+*.code-workspace
+
+# 依赖管理
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+
+# 其他
+*.log
+.cache/
+*.tmp
